@@ -15,6 +15,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LIB_RS = os.path.join(REPO_ROOT, "contracts", "watcher-registry", "src", "lib.rs")
 INDEX_TS = os.path.join(REPO_ROOT, "bindings", "watcher-registry", "src", "index.ts")

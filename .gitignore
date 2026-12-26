@@ -14,7 +14,6 @@ target/
 *.snap.new
 
 # IDE / editor
-.vscode/
 .idea/
 *.iml
 *.swp
@@ -31,8 +30,6 @@ abi/
 .deploy-state/
 
 # Environment secrets
-.env
-.env.*
 !.env.example
 
 # cargo-mutants output
@@ -71,3 +68,4 @@ Thumbs.db
 
 # lychee link-check cache
 .lycheecache
+config.bat
